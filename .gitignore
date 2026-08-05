@@ -1,0 +1,7 @@
+venv
+generatedDocs
+generatedTxt
+.last_project_dir
+*.docx
+*.png
+images
